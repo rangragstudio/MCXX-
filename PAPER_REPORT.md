@@ -1,14 +1,14 @@
 # Paper portfolio report
 
-Updated: 2026-12-16 22:17 UTC. **PAPER TRADING with simulated fills on proxy prices. No real money, no real orders.**
+Updated: 2026-12-17 06:25 UTC. **PAPER TRADING with simulated fills on proxy prices. No real money, no real orders.**
 
 ## Total money now: Rs15,000.00
 
 - Based on the last daily close (no fresh live price).
 - Profit / loss: **+Rs0.00 (+0.00%)** since start with Rs15,000
-- Day 26 of 60 (MCX trading days). Data through 2026-12-15.
+- Day 27 of 60 (MCX trading days). Data through 2026-12-16.
 - Closed trades: 0. Costs and tax paid: Rs0.00. Risk vetoes/blocks: 0. Halted: no.
-- Liquid fund would have earned Rs97.32 in the same time. Net after AI cost: +Rs0.00 -> **behind the liquid fund**.
+- Liquid fund would have earned Rs99.95 in the same time. Net after AI cost: +Rs0.00 -> **behind the liquid fund**.
 
 ## Each asset
 
@@ -25,7 +25,6 @@ Updated: 2026-12-16 22:17 UTC. **PAPER TRADING with simulated fills on proxy pri
 
 | Date | Total money | Change |
 |---|---|---|
-| 2026-11-17 | Rs15,000.00 | +Rs0.00 |
 | 2026-11-18 | Rs15,000.00 | +Rs0.00 |
 | 2026-11-19 | Rs15,000.00 | +Rs0.00 |
 | 2026-11-20 | Rs15,000.00 | +Rs0.00 |
@@ -45,6 +44,7 @@ Updated: 2026-12-16 22:17 UTC. **PAPER TRADING with simulated fills on proxy pri
 | 2026-12-11 | Rs15,000.00 | +Rs0.00 |
 | 2026-12-14 | Rs15,000.00 | +Rs0.00 |
 | 2026-12-15 | Rs15,000.00 | +Rs0.00 |
+| 2026-12-16 | Rs15,000.00 | +Rs0.00 |
 
 ## All trades
 
@@ -64,7 +64,7 @@ No trades yet. Staying in cash is a valid result.
 
 ## Go-live gates (all must pass before any real money)
 
-- FAIL: Paper trading days (need >= 60, have 26)
+- FAIL: Paper trading days (need >= 60, have 27)
 - FAIL: Closed paper trades (need >= 30, have 0)
 - FAIL: Expectancy per trade after costs (need > Rs0, have Rs0)
 - FAIL: Profit factor (need >= 1.3, have None)
@@ -76,8 +76,6 @@ No trades yet. Staying in cash is a valid result.
 
 ## Runner log (last 10 lines)
 ```
-2026-12-14T18:48:57 data: {"GOLDPETAL": 6597, "SILVER100": 6598, "CRUDEOILM": 6605, "BTC": 4471}
-2026-12-15T19:46:18 data: {"GOLDPETAL": 6598, "SILVER100": 6599, "CRUDEOILM": 6606, "BTC": 4472}
 2026-12-15T19:46:18 GOLDPETAL: 1 new bar(s), at 2026-12-14
 2026-12-15T19:46:18 BTC: 3 new bar(s), at 2026-12-14
 2026-12-15T22:49:31 data: {"GOLDPETAL": 6599, "SILVER100": 6600, "CRUDEOILM": 6607, "BTC": 4472}
@@ -86,4 +84,6 @@ No trades yet. Staying in cash is a valid result.
 2026-12-16T11:53:10 BTC: 1 new bar(s), at 2026-12-15
 2026-12-16T14:05:00 data: {"GOLDPETAL": 6599, "SILVER100": 6600, "CRUDEOILM": 6607, "BTC": 4473}
 2026-12-16T22:17:57 data: {"GOLDPETAL": 6599, "SILVER100": 6600, "CRUDEOILM": 6607, "BTC": 4473}
+2026-12-17T06:25:21 data: {"GOLDPETAL": 6600, "SILVER100": 6601, "CRUDEOILM": 6608, "BTC": 4473}
+2026-12-17T06:25:21 GOLDPETAL: 1 new bar(s), at 2026-12-16
 ```

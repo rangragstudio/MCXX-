@@ -1,4 +1,4 @@
-# Order tickets for the next open (data up to 2026-12-15)
+# Order tickets for the next open (data up to 2026-12-16)
 
 PAPER SYSTEM. Act on these only in the real-money stage. One ticket per instrument.
 
