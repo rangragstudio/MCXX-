@@ -1,6 +1,6 @@
 # Paper portfolio report
 
-Updated: 2026-12-21 06:05 UTC. **PAPER TRADING with simulated fills on proxy prices. No real money, no real orders.**
+Updated: 2026-12-21 10:16 UTC. **PAPER TRADING with simulated fills on proxy prices. No real money, no real orders.**
 
 ## Total money now: Rs15,000.00
 
@@ -76,7 +76,6 @@ No trades yet. Staying in cash is a valid result.
 
 ## Runner log (last 10 lines)
 ```
-2026-12-18T05:46:53 GOLDPETAL: 1 new bar(s), at 2026-12-17
 2026-12-18T09:18:14 data: {"GOLDPETAL": 6601, "SILVER100": 6602, "CRUDEOILM": 6609, "BTC": 4475}
 2026-12-18T09:18:14 BTC: 1 new bar(s), at 2026-12-17
 2026-12-18T15:54:31 data: {"GOLDPETAL": 6601, "SILVER100": 6602, "CRUDEOILM": 6609, "BTC": 4475}
@@ -86,4 +85,5 @@ No trades yet. Staying in cash is a valid result.
 2026-12-20T05:31:02 data: {"GOLDPETAL": 6602, "SILVER100": 6603, "CRUDEOILM": 6610, "BTC": 4476}
 2026-12-20T05:31:02 BTC: 1 new bar(s), at 2026-12-18
 2026-12-21T06:05:18 data: {"GOLDPETAL": 6602, "SILVER100": 6603, "CRUDEOILM": 6610, "BTC": 4477}
+2026-12-21T10:16:07 data: {"GOLDPETAL": 6602, "SILVER100": 6603, "CRUDEOILM": 6610, "BTC": 4478}
 ```
