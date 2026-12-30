@@ -150,9 +150,13 @@
   {
    "date": "2026-12-29",
    "equity": 9000.0
+  },
+  {
+   "date": "2026-12-30",
+   "equity": 9000.0
   }
  ],
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "halted": false,
  "vetoes": 0,
  "enabled": [],
@@ -215,7 +219,8 @@
   "2026-12-23 RESEARCH downtrend, ATR 357.0 (2.80% of price) | QUANT no enabled strategies | CIO wants +0 (now +0)",
   "2026-12-24 RESEARCH downtrend, ATR 347.4 (2.70% of price) | QUANT no enabled strategies | CIO wants +0 (now +0)",
   "2026-12-28 RESEARCH downtrend, ATR 339.2 (2.66% of price) | QUANT no enabled strategies | CIO wants +0 (now +0)",
-  "2026-12-29 RESEARCH downtrend, ATR 337.2 (2.66% of price) | QUANT no enabled strategies | CIO wants +0 (now +0)"
+  "2026-12-29 RESEARCH downtrend, ATR 337.2 (2.66% of price) | QUANT no enabled strategies | CIO wants +0 (now +0)",
+  "2026-12-30 RESEARCH downtrend, ATR 1219.1 (9.67% of price) | QUANT no enabled strategies | CIO wants +0 (now +0)"
  ],
  "audit": []
 }
